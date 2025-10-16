@@ -1,0 +1,25 @@
+fastapi
+uvicorn[standard]
+httpx
+beautifulsoup4
+pydantic
+python-multipart
+python-dotenv
+lxml
+pandas
+playwright
+openai
+tiktoken
+# Advanced data cleaning libraries (compatible versions)
+phonenumbers
+email-validator
+usaddress
+python-dateutil
+nltk
+fuzzywuzzy
+python-Levenshtein
+# Remove problematic dependencies
+# spacy
+# langchain
+# langchain-openai
+
